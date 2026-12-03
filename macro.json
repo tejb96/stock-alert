@@ -1,15 +1,25 @@
 {
  "active": [
+  "funding_stress",
   "vol_normalizing"
  ],
- "asof": "2026-12-01",
- "bottomed": false,
+ "asof": "2026-12-02",
+ "bottomed": true,
  "fired": {
+  "funding_stress": "2026-12-02",
   "vol_capitulation": "2026-11-23",
   "vol_normalizing": "2026-12-01",
   "vol_shock": "2026-11-17"
  },
  "last": {
+  "funding_stress": {
+   "day": "2026-12-02",
+   "readings": {
+    "SOFR over IORB": 11.0
+   },
+   "severity": 1.1,
+   "spy": 738.86
+  },
   "vol_capitulation": {
    "day": "2026-11-23",
    "readings": {
@@ -37,5 +47,11 @@
    "spy": 732.44
   }
  },
- "open": {}
+ "open": {
+  "funding_stress": {
+   "sessions": 1,
+   "since": "2026-12-02",
+   "title": "Repo funding stress"
+  }
+ }
 }
