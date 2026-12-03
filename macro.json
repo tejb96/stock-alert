@@ -3,7 +3,7 @@
   "funding_stress",
   "vol_normalizing"
  ],
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "bottomed": true,
  "fired": {
   "funding_stress": "2026-12-02",
@@ -49,7 +49,7 @@
  },
  "open": {
   "funding_stress": {
-   "sessions": 1,
+   "sessions": 2,
    "since": "2026-12-02",
    "title": "Repo funding stress"
   }
