@@ -41,11 +41,6 @@
    "traded": "2026-09-22"
   },
   {
-   "member": "Michael Rulli",
-   "ticker": "GS",
-   "traded": "2026-09-03"
-  },
-  {
    "member": "Lloyd Doggett",
    "ticker": "HD",
    "traded": "2026-09-17"
@@ -74,16 +69,6 @@
    "member": "Maria Elvira Salazar",
    "ticker": "META",
    "traded": "2026-09-22"
-  },
-  {
-   "member": "Maria Elvira Salazar",
-   "ticker": "OKTA",
-   "traded": "2026-09-04"
-  },
-  {
-   "member": "Maria Elvira Salazar",
-   "ticker": "SNOW",
-   "traded": "2026-09-04"
   },
   {
    "member": "Gilbert Cisneros",
@@ -144,11 +129,6 @@
    "member": "Gilbert Cisneros",
    "ticker": "GTES",
    "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "GMED",
-   "traded": "2026-09-03"
   },
   {
    "member": "Gilbert Cisneros",
@@ -653,6 +633,7 @@
   "20035588": "2026-10-13",
   "20035590": "2026-10-07",
   "20035591": "2026-10-30",
+  "20035601": "2026-12-02",
   "20035622": "2026-10-12",
   "20035627": "2026-10-14",
   "20035635": "2026-10-12",
