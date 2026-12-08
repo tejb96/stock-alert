@@ -1,12 +1,14 @@
 {
- "active": [],
- "asof": "2026-12-04",
+ "active": [
+  "vol_shock"
+ ],
+ "asof": "2026-12-07",
  "bottomed": false,
  "fired": {
   "funding_stress": "2026-12-02",
   "vol_capitulation": "2026-11-23",
   "vol_normalizing": "2026-12-01",
-  "vol_shock": "2026-11-17"
+  "vol_shock": "2026-12-07"
  },
  "last": {
   "funding_stress": {
@@ -35,14 +37,20 @@
    "spy": 739.05
   },
   "vol_shock": {
-   "day": "2026-11-17",
+   "day": "2026-12-07",
    "readings": {
-    "9-day/3-month": 1.0689,
-    "VIX": 25.46
+    "9-day/3-month": 1.0664,
+    "VIX": 23.26
    },
-   "severity": 1.018,
-   "spy": 732.44
+   "severity": 1.0156,
+   "spy": 721.14
   }
  },
- "open": {}
+ "open": {
+  "vol_shock": {
+   "sessions": 1,
+   "since": "2026-12-07",
+   "title": "Volatility shock"
+  }
+ }
 }
