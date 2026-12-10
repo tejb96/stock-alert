@@ -7,11 +7,6 @@
   },
   {
    "member": "Cleo Fields",
-   "ticker": "MSFT",
-   "traded": "2026-09-10"
-  },
-  {
-   "member": "Cleo Fields",
    "ticker": "NFLX",
    "traded": "2026-09-14"
   },
@@ -29,11 +24,6 @@
    "member": "Lloyd Doggett",
    "ticker": "HD",
    "traded": "2026-09-17"
-  },
-  {
-   "member": "Lloyd Doggett",
-   "ticker": "IBM",
-   "traded": "2026-09-10"
   },
   {
    "member": "Lloyd Doggett",
@@ -599,6 +589,91 @@
    "member": "Carol Devine Miller",
    "ticker": "SPGI",
    "traded": "2026-11-02"
+  },
+  {
+   "member": "John J Mr McGuire",
+   "ticker": "AMZN",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "John J Mr McGuire",
+   "ticker": "AVGO",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "John J Mr McGuire",
+   "ticker": "MU",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "John J Mr McGuire",
+   "ticker": "MSFT",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "MMM",
+   "traded": "2026-11-05"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "AMZN",
+   "traded": "2026-11-05"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "AAPL",
+   "traded": "2026-11-05"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "BEP",
+   "traded": "2026-11-30"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "GEHC",
+   "traded": "2026-11-05"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "MRVL",
+   "traded": "2026-11-11"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "META",
+   "traded": "2026-11-05"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "META",
+   "traded": "2026-11-30"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "MSFT",
+   "traded": "2026-11-05"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "NVDA",
+   "traded": "2026-11-10"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "NVDA",
+   "traded": "2026-11-30"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "PFE",
+   "traded": "2026-11-05"
+  },
+  {
+   "member": "Maria Elvira Salazar",
+   "ticker": "GWW",
+   "traded": "2026-11-05"
   }
  ],
  "seen": {
@@ -667,6 +742,7 @@
   "20036891": "2026-11-21",
   "20036908": "2026-11-24",
   "20037919": "2026-11-29",
+  "20037940": "2026-12-08",
   "20037942": "2026-12-07",
   "20037952": "2026-12-03",
   "20037954": "2026-12-03",
@@ -674,6 +750,8 @@
   "20037958": "2026-12-03",
   "20037960": "2026-12-04",
   "20037961": "2026-12-04",
+  "20037974": "2026-12-08",
+  "20037975": "2026-12-08",
   "20037987": "2026-12-07"
  }
 }
