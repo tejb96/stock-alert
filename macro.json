@@ -1,6 +1,8 @@
 {
- "active": [],
- "asof": "2026-12-09",
+ "active": [
+  "vol_shock"
+ ],
+ "asof": "2026-12-10",
  "bottomed": false,
  "fired": {
   "funding_stress": "2026-12-02",
