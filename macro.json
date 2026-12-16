@@ -1,11 +1,13 @@
 {
- "active": [],
- "asof": "2026-12-14",
+ "active": [
+  "vol_normalizing"
+ ],
+ "asof": "2026-12-16",
  "bottomed": false,
  "fired": {
   "funding_stress": "2026-12-02",
   "vol_capitulation": "2026-11-23",
-  "vol_normalizing": "2026-12-01",
+  "vol_normalizing": "2026-12-16",
   "vol_shock": "2026-12-07"
  },
  "last": {
@@ -26,13 +28,13 @@
    "spy": 722.29
   },
   "vol_normalizing": {
-   "day": "2026-12-01",
+   "day": "2026-12-16",
    "readings": {
-    "9-day/3-month": 0.9341,
-    "VIX": 19.26
+    "9-day/3-month": 0.9486,
+    "VIX": 23.77
    },
    "severity": 1.0,
-   "spy": 739.05
+   "spy": 696.15
   },
   "vol_shock": {
    "day": "2026-12-07",
