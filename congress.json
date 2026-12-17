@@ -11,11 +11,6 @@
    "traded": "2026-09-22"
   },
   {
-   "member": "Lloyd Doggett",
-   "ticker": "HD",
-   "traded": "2026-09-17"
-  },
-  {
    "member": "Maria Elvira Salazar",
    "ticker": "META",
    "traded": "2026-09-22"
@@ -44,11 +39,6 @@
    "member": "Gilbert Cisneros",
    "ticker": "APP",
    "traded": "2026-09-18"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "BCPC",
-   "traded": "2026-09-17"
   },
   {
    "member": "Gilbert Cisneros",
@@ -82,16 +72,6 @@
   },
   {
    "member": "Gilbert Cisneros",
-   "ticker": "MOG.A",
-   "traded": "2026-09-17"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "NXPI",
-   "traded": "2026-09-17"
-  },
-  {
-   "member": "Gilbert Cisneros",
    "ticker": "ON",
    "traded": "2026-09-28"
   },
@@ -102,11 +82,6 @@
   },
   {
    "member": "Gilbert Cisneros",
-   "ticker": "STAG",
-   "traded": "2026-09-17"
-  },
-  {
-   "member": "Gilbert Cisneros",
    "ticker": "TSM",
    "traded": "2026-09-22"
   },
@@ -114,11 +89,6 @@
    "member": "Gilbert Cisneros",
    "ticker": "TNDM",
    "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "COCO",
-   "traded": "2026-09-17"
   },
   {
    "member": "Gilbert Cisneros",
@@ -249,11 +219,6 @@
    "member": "Thomas H. Kean",
    "ticker": "ESAB",
    "traded": "2026-09-29"
-  },
-  {
-   "member": "Thomas H. Kean",
-   "ticker": "TXN",
-   "traded": "2026-09-17"
   },
   {
    "member": "John J Mr McGuire",
@@ -644,6 +609,206 @@
    "member": "Jonathan Jackson",
    "ticker": "PANW",
    "traded": "2026-11-19"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "ACN",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "AMD",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "APP",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "AZTA",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "BNS",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "BE",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "BOOT",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "KMX",
+   "traded": "2026-11-17"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "CHGCF",
+   "traded": "2026-11-13"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "COHR",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "COIN",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "CMCSA",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "COMP",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "COST",
+   "traded": "2026-11-09"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "CRWD",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "CYTK",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "DELL",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "DB",
+   "traded": "2026-11-17"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "FDS",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "GIS",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "IP",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "KLAC",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "MOS",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "NHI",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "NEO",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "NVS",
+   "traded": "2026-11-23"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "OKTA",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "PBT",
+   "traded": "2026-11-23"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "SHAK",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "SKYD",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "TTWO",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "TSLA",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "COO",
+   "traded": "2026-11-17"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "DSGX",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "DSGX",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "UFPI",
+   "traded": "2026-12-01"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "WDC",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "WUXIF",
+   "traded": "2026-11-13"
+  },
+  {
+   "member": "Gilbert Cisneros",
+   "ticker": "YETI",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Josh Gottheimer",
+   "ticker": "MSFT",
+   "traded": "2026-11-11"
   }
  ],
  "seen": {
@@ -712,10 +877,13 @@
   "20037961": "2026-12-04",
   "20037974": "2026-12-08",
   "20037975": "2026-12-08",
+  "20037978": "2026-12-15",
   "20037982": "2026-12-14",
   "20037987": "2026-12-07",
   "20037991": "2026-12-11",
   "20038015": "2026-12-10",
-  "20038041": "2026-12-14"
+  "20038026": "2026-12-15",
+  "20038041": "2026-12-14",
+  "20038054": "2026-12-15"
  }
 }
