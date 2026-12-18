@@ -17,11 +17,6 @@
   },
   {
    "member": "Gilbert Cisneros",
-   "ticker": "ABT",
-   "traded": "2026-09-18"
-  },
-  {
-   "member": "Gilbert Cisneros",
    "ticker": "AEIS",
    "traded": "2026-09-29"
   },
@@ -37,18 +32,8 @@
   },
   {
    "member": "Gilbert Cisneros",
-   "ticker": "APP",
-   "traded": "2026-09-18"
-  },
-  {
-   "member": "Gilbert Cisneros",
    "ticker": "BHE",
    "traded": "2026-10-01"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "CINF",
-   "traded": "2026-09-18"
   },
   {
    "member": "Gilbert Cisneros",
@@ -97,23 +82,8 @@
   },
   {
    "member": "Gilbert Cisneros",
-   "ticker": "VZ",
-   "traded": "2026-09-18"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "WUXIF",
-   "traded": "2026-09-18"
-  },
-  {
-   "member": "Gilbert Cisneros",
    "ticker": "YETI",
    "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "ZTS",
-   "traded": "2026-09-18"
   },
   {
    "member": "Rick Larsen",
@@ -146,11 +116,6 @@
    "traded": "2026-09-30"
   },
   {
-   "member": "Richard Dean Dr McCormick",
-   "ticker": "BRK.B",
-   "traded": "2026-09-18"
-  },
-  {
    "member": "David J. Taylor",
    "ticker": "T",
    "traded": "2026-10-09"
@@ -164,11 +129,6 @@
    "member": "David J. Taylor",
    "ticker": "RPM",
    "traded": "2026-10-09"
-  },
-  {
-   "member": "Laurel Lee",
-   "ticker": "NOKBF",
-   "traded": "2026-09-18"
   },
   {
    "member": "Jonathan Jackson",
@@ -809,9 +769,15 @@
    "member": "Josh Gottheimer",
    "ticker": "MSFT",
    "traded": "2026-11-11"
+  },
+  {
+   "member": "Grace Meng",
+   "ticker": "GOOGL",
+   "traded": "2026-11-20"
   }
  ],
  "seen": {
+  "20021826": "2026-12-16",
   "20024921": "2026-11-09",
   "20035014": "2026-11-09",
   "20035057": "2026-12-04",
@@ -875,6 +841,7 @@
   "20037958": "2026-12-03",
   "20037960": "2026-12-04",
   "20037961": "2026-12-04",
+  "20037968": "2026-12-16",
   "20037974": "2026-12-08",
   "20037975": "2026-12-08",
   "20037978": "2026-12-15",
@@ -882,6 +849,7 @@
   "20037987": "2026-12-07",
   "20037991": "2026-12-11",
   "20038015": "2026-12-10",
+  "20038024": "2026-12-16",
   "20038026": "2026-12-15",
   "20038041": "2026-12-14",
   "20038054": "2026-12-15"
