@@ -1,21 +1,6 @@
 {
  "buys": [
   {
-   "member": "David J. Taylor",
-   "ticker": "AMGN",
-   "traded": "2026-09-22"
-  },
-  {
-   "member": "David J. Taylor",
-   "ticker": "HD",
-   "traded": "2026-09-22"
-  },
-  {
-   "member": "Maria Elvira Salazar",
-   "ticker": "META",
-   "traded": "2026-09-22"
-  },
-  {
    "member": "Gilbert Cisneros",
    "ticker": "AEIS",
    "traded": "2026-09-29"
@@ -42,16 +27,6 @@
   },
   {
    "member": "Gilbert Cisneros",
-   "ticker": "EPAC",
-   "traded": "2026-09-21"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "FSS",
-   "traded": "2026-09-21"
-  },
-  {
-   "member": "Gilbert Cisneros",
    "ticker": "GTES",
    "traded": "2026-09-29"
   },
@@ -64,11 +39,6 @@
    "member": "Gilbert Cisneros",
    "ticker": "PRAX",
    "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "TSM",
-   "traded": "2026-09-22"
   },
   {
    "member": "Gilbert Cisneros",
@@ -789,6 +759,101 @@
    "member": "Thomas H. Kean",
    "ticker": "TLN",
    "traded": "2026-11-10"
+  },
+  {
+   "member": "John James",
+   "ticker": "ANT",
+   "traded": "2026-11-19"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "AEIS",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "AMD",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "ALB",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "AEE",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "AXP",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "AMAT",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "ADSK",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "BKR",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "BKNG",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "AVGO",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "CAT",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "CEG",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "DECK",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "DELL",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "ETN",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "GEV",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "NVDA",
+   "traded": "2026-12-11"
+  },
+  {
+   "member": "Dan Newhouse",
+   "ticker": "VRT",
+   "traded": "2026-12-11"
   }
  ],
  "seen": {
@@ -803,11 +868,7 @@
   "20035591": "2026-10-30",
   "20035601": "2026-12-02",
   "20035662": "2026-11-05",
-  "20035669": "2026-10-22",
-  "20035687": "2026-10-20",
   "20035689": "2026-10-28",
-  "20035691": "2026-10-20",
-  "20035700": "2026-10-22",
   "20035710": "2026-10-28",
   "20035714": "2026-10-27",
   "20035715": "2026-10-27",
@@ -842,6 +903,7 @@
   "20036875": "2026-11-24",
   "20036879": "2026-12-03",
   "20036883": "2026-11-20",
+  "20036884": "2026-12-18",
   "20036891": "2026-11-21",
   "20036908": "2026-11-24",
   "20037919": "2026-11-29",
@@ -865,6 +927,7 @@
   "20038015": "2026-12-10",
   "20038024": "2026-12-16",
   "20038026": "2026-12-15",
+  "20038037": "2026-12-18",
   "20038041": "2026-12-14",
   "20038047": "2026-12-17",
   "20038054": "2026-12-15"
