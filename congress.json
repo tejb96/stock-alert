@@ -854,6 +854,116 @@
    "member": "Dan Newhouse",
    "ticker": "VRT",
    "traded": "2026-12-11"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "GOOG",
+   "traded": "2026-11-06"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "AXP",
+   "traded": "2026-11-06"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "ANT",
+   "traded": "2026-11-27"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "ANT",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "BRK.B",
+   "traded": "2026-11-06"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "CASY",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "CASY",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "CASY",
+   "traded": "2026-11-27"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "CTAS",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "KO",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "KO",
+   "traded": "2026-11-27"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "HCA",
+   "traded": "2026-11-06"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "MNST",
+   "traded": "2026-11-06"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "PANW",
+   "traded": "2026-11-27"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "SEIC",
+   "traded": "2026-11-27"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "SEIC",
+   "traded": "2026-11-20"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "SEIC",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "SPCX",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "SPCX",
+   "traded": "2026-11-27"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "TRV",
+   "traded": "2026-11-27"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "TRV",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Jared Moskowitz",
+   "ticker": "TRV",
+   "traded": "2026-11-20"
   }
  ],
  "seen": {
@@ -921,6 +1031,7 @@
   "20037975": "2026-12-08",
   "20037978": "2026-12-15",
   "20037982": "2026-12-14",
+  "20037985": "2026-12-21",
   "20037987": "2026-12-07",
   "20037991": "2026-12-11",
   "20038013": "2026-12-17",
