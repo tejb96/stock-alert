@@ -153,11 +153,6 @@
   {
    "member": "John J Mr McGuire",
    "ticker": "MU",
-   "traded": "2026-09-24"
-  },
-  {
-   "member": "John J Mr McGuire",
-   "ticker": "MU",
    "traded": "2026-09-25"
   },
   {
@@ -964,6 +959,336 @@
    "member": "Jared Moskowitz",
    "ticker": "TRV",
    "traded": "2026-11-20"
+  },
+  {
+   "member": "Byron Donalds",
+   "ticker": "DXCM",
+   "traded": "2026-11-10"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "MMM",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "ACN",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "AMD",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "AMD",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "AMD",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "ABNB",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "AEP",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "AMT",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "ANT",
+   "traded": "2026-11-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "APP",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "XYZ",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "BA",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "BMY",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "BMY",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "BTI",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "CAH",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "CAVA",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "SCHW",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "CIEN",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "CMS",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "CEG",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "DAL",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "EMR",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "ESLOY",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "F",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "FPS",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "FCX",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "FSNUY",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "GVA",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "ICE",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "JPM",
+   "traded": "2026-09-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "JPM",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "KEY",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "LAMR",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "LOW",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "META",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "META",
+   "traded": "2026-11-09"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "META",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "MSFT",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "MRNA",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "NTRA",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "NVDA",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "NVDA",
+   "traded": "2026-11-09"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "NVDA",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "PLTR",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "PH",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "PH",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "PG",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "RVMD",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "ROIV",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "SBAC",
+   "traded": "2028-02-23"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "STX",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "STX",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "SPCX",
+   "traded": "2026-10-26"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "SPCX",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "SPCX",
+   "traded": "2026-10-30"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "SNPS",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "TSLA",
+   "traded": "2026-10-20"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "TWLO",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "VRSN",
+   "traded": "2026-11-25"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "WELL",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "WDC",
+   "traded": "2026-10-05"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "WDC",
+   "traded": "2026-10-31"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "XEL",
+   "traded": "2026-11-12"
+  },
+  {
+   "member": "Lucia Kay Ms McBath",
+   "ticker": "XEL",
+   "traded": "2026-11-25"
   }
  ],
  "seen": {
@@ -972,6 +1297,7 @@
   "20035014": "2026-11-09",
   "20035057": "2026-12-04",
   "20035340": "2026-12-01",
+  "20035402": "2026-12-22",
   "20035484": "2026-11-01",
   "20035525": "2026-10-27",
   "20035563": "2026-10-27",
@@ -1034,6 +1360,7 @@
   "20037985": "2026-12-21",
   "20037987": "2026-12-07",
   "20037991": "2026-12-11",
+  "20037998": "2026-12-22",
   "20038013": "2026-12-17",
   "20038015": "2026-12-10",
   "20038024": "2026-12-16",
@@ -1041,6 +1368,7 @@
   "20038037": "2026-12-18",
   "20038041": "2026-12-14",
   "20038047": "2026-12-17",
-  "20038054": "2026-12-15"
+  "20038054": "2026-12-15",
+  "20038076": "2026-12-22"
  }
 }
