@@ -2,58 +2,8 @@
  "buys": [
   {
    "member": "Gilbert Cisneros",
-   "ticker": "AEIS",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "ALKS",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "ALGM",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
    "ticker": "BHE",
    "traded": "2026-10-01"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "CYTK",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "GTES",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "ON",
-   "traded": "2026-09-28"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "PRAX",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "TNDM",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "RARE",
-   "traded": "2026-09-29"
-  },
-  {
-   "member": "Gilbert Cisneros",
-   "ticker": "YETI",
-   "traded": "2026-09-29"
   },
   {
    "member": "Rick Larsen",
@@ -64,26 +14,6 @@
    "member": "Rick Larsen",
    "ticker": "WSM",
    "traded": "2026-10-08"
-  },
-  {
-   "member": "Lisa McClain",
-   "ticker": "CAT",
-   "traded": "2026-09-28"
-  },
-  {
-   "member": "Lisa McClain",
-   "ticker": "IBRX",
-   "traded": "2026-09-30"
-  },
-  {
-   "member": "Lisa McClain",
-   "ticker": "IBRX",
-   "traded": "2026-09-28"
-  },
-  {
-   "member": "Lisa McClain",
-   "ticker": "MSFT",
-   "traded": "2026-09-30"
   },
   {
    "member": "David J. Taylor",
@@ -99,21 +29,6 @@
    "member": "David J. Taylor",
    "ticker": "RPM",
    "traded": "2026-10-09"
-  },
-  {
-   "member": "Jonathan Jackson",
-   "ticker": "DDOG",
-   "traded": "2026-09-28"
-  },
-  {
-   "member": "Jonathan Jackson",
-   "ticker": "EL",
-   "traded": "2026-09-28"
-  },
-  {
-   "member": "Jonathan Jackson",
-   "ticker": "GH",
-   "traded": "2026-09-28"
   },
   {
    "member": "Cleo Fields",
@@ -144,11 +59,6 @@
    "member": "David J. Taylor",
    "ticker": "RPM",
    "traded": "2026-10-15"
-  },
-  {
-   "member": "Thomas H. Kean",
-   "ticker": "ESAB",
-   "traded": "2026-09-29"
   },
   {
    "member": "John J Mr McGuire",
@@ -1113,11 +1023,6 @@
   {
    "member": "Lucia Kay Ms McBath",
    "ticker": "JPM",
-   "traded": "2026-09-30"
-  },
-  {
-   "member": "Lucia Kay Ms McBath",
-   "ticker": "JPM",
    "traded": "2026-10-05"
   },
   {
@@ -1284,6 +1189,11 @@
    "member": "Lucia Kay Ms McBath",
    "ticker": "XEL",
    "traded": "2026-11-25"
+  },
+  {
+   "member": "David J. Taylor",
+   "ticker": "MPC",
+   "traded": "2026-12-21"
   }
  ],
  "seen": {
@@ -1294,10 +1204,8 @@
   "20035340": "2026-12-01",
   "20035402": "2026-12-22",
   "20035484": "2026-11-01",
-  "20035591": "2026-10-30",
   "20035601": "2026-12-02",
   "20035662": "2026-11-05",
-  "20035734": "2026-10-30",
   "20035743": "2026-11-01",
   "20035751": "2026-11-02",
   "20035757": "2026-11-13",
@@ -1358,6 +1266,8 @@
   "20038047": "2026-12-17",
   "20038054": "2026-12-15",
   "20038076": "2026-12-22",
-  "20038106": "2026-12-23"
+  "20038077": "2026-12-28",
+  "20038106": "2026-12-23",
+  "20038113": "2026-12-28"
  }
 }
